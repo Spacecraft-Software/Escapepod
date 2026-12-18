@@ -42,7 +42,7 @@ Rationale: The project posture is stated where a reader looks first.  Source: St
 
 @item ESC-SRS-003 @emph{Agent context files}
 @anchor{ESC-SRS-003}
-The repository shall carry @code{AGENTS.md}, @code{CLAUDE.md}, and @code{SKILL.md} at its root.
+The repository shall carry @code{AGENTS.md} and @code{SKILL.md} at its root, and no @code{CLAUDE.md}.
 
 Rationale: Agents load project invariants from these files.  Source: Standard §5.7; CLI Standard rule 4.  Method: inspection.  Priority: mandatory.  Status: verified.
 

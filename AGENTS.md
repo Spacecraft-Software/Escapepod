@@ -5,8 +5,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # AGENTS.md — Escape Pod
 
-This file is the authoritative agent context (Standard §5.7). New project
-knowledge goes here, not in `CLAUDE.md`.
+This file is the only agent context file (Standard §5.7); there is no
+`CLAUDE.md`. New project knowledge goes here.
 
 ## Project identity
 
@@ -125,3 +125,25 @@ Inspections are recorded under `doc/records/`.
 - Work packages and tasks: `PLAN.md`, `TODO.md`
 - Tailoring and gate records: `COMPLIANCE.md`
 - Local gate: `tools/ci.nu`
+
+## Claude Code
+
+Only Claude Code acts on this section; other harnesses can skip it.
+
+### Skills to load
+
+1. `engram-context escapepod`, then `spacecraft-steelbore-standard`.
+2. `microsoft-rust-guidelines` before any `.rs` file. Add `spacecraft-rust-guidelines` on top
+   for the `poll(2)` loop and the latency budget.
+3. `spacecraft-cli-standard` + `spacecraft-agentic-cli` for the CLI (M2), and before
+   editing `SKILL.md`.
+4. `spacecraft-accessibility-support` + `steelbore-color-palette` for the theme and
+   the accessible `event monitor`.
+5. `spacecraft-nu-guidelines` for every `.nu` under `tools/`.
+6. `spacecraft-nix-guidelines` for `flake.nix` and `packaging/default.nix`, and
+   `spacecraft-guile-guidelines` for `packaging/guix.scm`.
+7. `spacecraft-texinfo-document` for `doc/*.texi`.
+8. `spacecraft-cli-shell` + `spacecraft-cli-preference` before shell commands;
+   `spacecraft-missing-pkg` when a tool is absent.
+
+Give the maintainer shell commands in Nushell syntax.

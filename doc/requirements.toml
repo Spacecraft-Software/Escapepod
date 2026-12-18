@@ -51,7 +51,7 @@ priority = "mandatory"
 method = "inspection"
 status = "verified"
 source = "Standard §5.7; CLI Standard rule 4"
-statement = "The repository shall carry `AGENTS.md`, `CLAUDE.md`, and `SKILL.md` at its root."
+statement = "The repository shall carry `AGENTS.md` and `SKILL.md` at its root, and no `CLAUDE.md`."
 rationale = "Agents load project invariants from these files."
 
 [[requirement]]

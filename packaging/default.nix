@@ -27,7 +27,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
       ../schemas
       ../packaging
       ../AGENTS.md
-      ../CLAUDE.md
       ../SKILL.md
       ../CONTRIBUTING.md
       ../clippy.toml
