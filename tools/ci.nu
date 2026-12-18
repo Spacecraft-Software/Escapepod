@@ -13,7 +13,6 @@
 const POSTURE = [
     README.md
     AGENTS.md
-    CLAUDE.md
     SKILL.md
     NOTICE.md
     CONTRIBUTING.md

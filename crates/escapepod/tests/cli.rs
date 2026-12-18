@@ -876,7 +876,7 @@ fn schema_is_valid_json_schema_2020_12() {
 /// The repository's context files are present (agentic CLI audit 1-3).
 #[test]
 fn context_files_are_present() {
-    for f in ["AGENTS.md", "CLAUDE.md", "SKILL.md", "CONTRIBUTING.md"] {
+    for f in ["AGENTS.md", "SKILL.md", "CONTRIBUTING.md"] {
         assert!(Path::new("../..").join(f).is_file(), "{f}");
     }
 }
